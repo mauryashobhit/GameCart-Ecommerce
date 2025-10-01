@@ -1,0 +1,30 @@
+gamecart-project/
+├── backend/
+│   ├── models/
+│   │   ├── Product.js
+│   │   ├── Review.js
+│   │   └── User.js
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── routes/
+│   │   ├── productRoutes.js
+│   │   ├── reviewRoutes.js
+│   │   └── userRoutes.js
+│   ├── controllers/
+│   │   ├── productController.js
+│   │   └── userController.js
+│   ├── config/
+│   │   └── db.js (optional)
+│   ├── server.js
+│   └── package.json
+│
+└── frontend/
+    ├── src/
+    │   ├── components/
+    │   │   ├── Navbar.jsx
+    │   │   ├── ProductList.jsx
+    │   │   └── other UI components (CartPage.jsx, AdminDashboard.jsx etc.)
+    │   ├── App.js
+    │   └── index.js
+    ├── package.json
+    └── .env
